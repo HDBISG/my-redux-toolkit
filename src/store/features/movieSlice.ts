@@ -43,6 +43,7 @@ export const movieSlice = createSlice({
     builder
     .addCase(increment, (state, {payload})=>{
       // increment方法触发时的处理
+      console.log("increase", payload);
       state.list.push(payload.value)
       state.totals = state.list.length
     })
